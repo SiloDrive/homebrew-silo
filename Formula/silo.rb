@@ -1,33 +1,36 @@
 class Silo < Formula
   desc "Single-binary file sync server with per-library end-to-end encryption"
   homepage "https://silodrive.io"
-  version "0.13.0"
+  version "0.17.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://silodrive.io/alpha/download/silo/silo-v0.13.0-darwin-arm64.tar.gz"
-      sha256 "63230e740536226e41ff3a18baef827701cc6f538eb0572fcd72cabfc814d0da"
+      url "https://silodrive.io/alpha/download/silo/silo-v0.17.0-darwin-arm64.tar.gz"
+      sha256 "a650095d20d4ea595562fca40250d09bf0b24d8714dd0a12cc220662ac3e3f34"
     end
     on_intel do
-      url "https://silodrive.io/alpha/download/silo/silo-v0.13.0-darwin-amd64.tar.gz"
-      sha256 "a946ca3a984d9073f620bb62dc628bc8d5271799b5cbf707258c42c3415d4dcf"
+      url "https://silodrive.io/alpha/download/silo/silo-v0.17.0-darwin-amd64.tar.gz"
+      sha256 "23e5d1a02b3b71700263221fbb141c62a4c909574bb6d63406275adc099643d4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://silodrive.io/alpha/download/silo/silo-v0.13.0-linux-arm64.tar.gz"
-      sha256 "29b765ae96677e3f273eee0680c244af997c88b5740527efa1c18e33e52a407d"
+      url "https://silodrive.io/alpha/download/silo/silo-v0.17.0-linux-arm64.tar.gz"
+      sha256 "be93d01397c4aeeb5c11153b501d44e2c87d8b69aa75dace03f2bc49c6de2c9a"
     end
     on_intel do
-      url "https://silodrive.io/alpha/download/silo/silo-v0.13.0-linux-amd64.tar.gz"
-      sha256 "a02f91dca7abc5fce200f4d99c8f7fd8a4a3402c2c59ac134a5a2ee483d018a9"
+      url "https://silodrive.io/alpha/download/silo/silo-v0.17.0-linux-amd64.tar.gz"
+      sha256 "1ab6fa4b9c6f281a0d06fc2f5180ea1c0e52abe0bf9b2fd5fe1e7df9f03d7331"
     end
   end
 
   def install
     bin.install "silo"
+    # The crates the binary links, from the tarball (#106). Homebrew keeps
+    # its LICENSE.txt and NOTICE in the keg on its own, as metafiles.
+    prefix.install "THIRD-PARTY-NOTICES.txt"
 
     # Which package manager owns this binary. The binary inside the release
     # tarball is the tarball build, stamped InstallMethod=tarball, so without
