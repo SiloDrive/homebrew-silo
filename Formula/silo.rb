@@ -1,28 +1,28 @@
 class Silo < Formula
   desc "Single-binary file sync server with per-library end-to-end encryption"
   homepage "https://silodrive.io"
-  version "0.17.0"
+  version "0.18.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://silodrive.io/alpha/download/silo/silo-v0.17.0-darwin-arm64.tar.gz"
-      sha256 "a650095d20d4ea595562fca40250d09bf0b24d8714dd0a12cc220662ac3e3f34"
+      url "https://silodrive.io/alpha/download/silo/silo-v0.18.0-darwin-arm64.tar.gz"
+      sha256 "9bd661a4dfd92674acfc7c6acbfc85f1bfb2d6b888fe669d604ec6fcf52005fc"
     end
     on_intel do
-      url "https://silodrive.io/alpha/download/silo/silo-v0.17.0-darwin-amd64.tar.gz"
-      sha256 "23e5d1a02b3b71700263221fbb141c62a4c909574bb6d63406275adc099643d4"
+      url "https://silodrive.io/alpha/download/silo/silo-v0.18.0-darwin-amd64.tar.gz"
+      sha256 "9f9f5d346b4adbb4b636a6b5d30e55f93b2ed50e95f28a4afc0d47228dea9a9d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://silodrive.io/alpha/download/silo/silo-v0.17.0-linux-arm64.tar.gz"
-      sha256 "be93d01397c4aeeb5c11153b501d44e2c87d8b69aa75dace03f2bc49c6de2c9a"
+      url "https://silodrive.io/alpha/download/silo/silo-v0.18.0-linux-arm64.tar.gz"
+      sha256 "e39252168b4d05555cc705ca79d975316c25d47c2e0e7307b872d90969e94a90"
     end
     on_intel do
-      url "https://silodrive.io/alpha/download/silo/silo-v0.17.0-linux-amd64.tar.gz"
-      sha256 "1ab6fa4b9c6f281a0d06fc2f5180ea1c0e52abe0bf9b2fd5fe1e7df9f03d7331"
+      url "https://silodrive.io/alpha/download/silo/silo-v0.18.0-linux-amd64.tar.gz"
+      sha256 "908fcfedbb19bdd594aa9578051aaaa662ffe95d5479e9938493827fcfa72cd4"
     end
   end
 
